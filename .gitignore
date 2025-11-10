@@ -1,0 +1,46 @@
+## Ignorar archivos y carpetas de compilación de .NET
+**/bin/
+**/obj/
+**/packages/
+
+## Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.cache
+
+## Archivos de usuario y configuraciones sensibles
+*.userosscache
+*.sln.ide
+*.userprefs
+
+## Archivos de NuGet
+packages/
+*.nupkg
+!*.nupkg.metadata
+
+## Archivos de compilación de .NET Core
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deployment
+
+## Archivos de runtime de .NET
+*.runtimeconfig.json
+*.runtimeconfig.dev.json
+
+## Archivos de configuración sensibles (edita según tu caso)
+appsettings.*.json  # Ignora appsettings.Development.json, etc., si tienen secretos
+secrets.json
+*.key
+
+## Logs y temporales
+logs/
+*.log
+TestResults/
+
+## Archivos de Git
+.DS_Store
+Thumbs.db
